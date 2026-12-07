@@ -177,6 +177,8 @@
   "dextinity.blocks.tipTapRichText.underline.tooltip": "Underline",
   "dextinity.blocks.tipTapRichText.undo.tooltip": "Undo",
   "dextinity.blocks.video.autoplay": "Autoplay",
+  "dextinity.blocks.video.isDecorative": "Decorative video",
+  "dextinity.blocks.video.isDecorative.helperText": "Hides the video from screen readers. Only available without controls.",
   "dextinity.blocks.video.loop": "Loop",
   "dextinity.blocks.video.previewImage": "Preview Image",
   "dextinity.blocks.video.showControls": "Show controls",
