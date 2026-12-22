@@ -52,6 +52,7 @@
   "dextinity.blocks.damVideo": "Video (CMS Asset)",
   "dextinity.blocks.drawer.addAndEdit": "add + edit",
   "dextinity.blocks.drawer.header": "Add new block",
+  "dextinity.blocks.drawer.recentlyUsed": "Recently used",
   "dextinity.blocks.drawer.searchField.placeholder": "Search...",
   "dextinity.blocks.externalLink": "External Link",
   "dextinity.blocks.image": "Image",
